@@ -51,7 +51,7 @@ target_link_libraries(FourierDeconstruct PRIVATE FFTW3::fftw3)
 enable_testing()
 
 add_executable(tests
-        tests/tests.cpp
+        tests/Tests.cpp
         src/dsp/Decomposer.cpp
         src/dsp/Session.cpp
         src/io/ProjectData.cpp)

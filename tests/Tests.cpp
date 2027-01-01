@@ -105,4 +105,4 @@ namespace
 }
 
 QTEST_GUILESS_MAIN(Tests)
-#include "tests.moc"
+#include "Tests.moc"
