@@ -1,0 +1,13 @@
+name: Tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - run: sudo apt-get update && sudo apt-get install -y qt6-base-dev libfftw3-dev
+      - run: cmake -S tests -B build/tests
+      - run: cmake --build build/tests --parallel
+      - run: ctest --test-dir build/tests --output-on-failure

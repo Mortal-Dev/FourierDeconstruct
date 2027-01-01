@@ -1,0 +1,9 @@
+{
+  "dependencies":
+  [
+    "qtbase",
+    "audiofile",
+    "fftw3",
+    { "name": "qtmultimedia", "default-features": false }
+  ]
+}

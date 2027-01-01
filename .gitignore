@@ -1,0 +1,14 @@
+# Build output (includes build/vcpkg_installed)
+build/
+cmake-build-*/
+
+# CLion / Visual Studio
+.idea/
+.vs/
+
+# Personal CMake settings (CMakePresets.json should be committed)
+CMakeUserPresets.json
+
+# OS files
+.DS_Store
+Thumbs.db
