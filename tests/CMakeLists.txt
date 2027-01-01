@@ -9,7 +9,7 @@ find_package(Qt6 REQUIRED COMPONENTS Core Test)
 enable_testing()
 
 set(SRC ${CMAKE_CURRENT_SOURCE_DIR}/../src)
-add_executable(tests tests.cpp
+add_executable(tests Tests.cpp
         ${SRC}/dsp/Decomposer.cpp
         ${SRC}/dsp/Session.cpp
         ${SRC}/io/ProjectData.cpp)
