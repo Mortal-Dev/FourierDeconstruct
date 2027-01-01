@@ -11,9 +11,9 @@ namespace fourier::io
 {
     struct ProjectState
     {
-        uint64_t first = 0;
-        uint64_t count = 0;
-        uint32_t waveCount = 0;
+        quint64 first = 0;
+        quint64 count = 0;
+        quint32 waveCount = 0;
         bool keepRemainder = true;
         std::vector<dsp::EditableWave> waves;
     };
